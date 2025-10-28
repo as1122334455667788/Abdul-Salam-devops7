@@ -1,0 +1,12 @@
+> addressbook@0.0.1 test /opt/app
+> jest
+
+ PASS  ./database.test.js
+  ✓ create person (20 ms)
+  ✓ get person (8 ms)
+  ✓ delete person (9 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Time:        2.345 s
+Ran all test suites.

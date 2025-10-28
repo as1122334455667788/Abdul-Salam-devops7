@@ -1,0 +1,1 @@
+"{\n  \"apps\": [\n    {\n      \"name\": \"api\",\n      \"script\": \"./bin/www\",\n      \"merge_logs\": true,\n      \"max_restarts\": 20,\n      \"instances\": 1,\n      \"max_memory_restart\": \"200M\",\n      \"env\": {\n        \"PORT\": 3000,\n        \"NODE_ENV\": \"production\"\n      }\n    }\n  ]\n}"

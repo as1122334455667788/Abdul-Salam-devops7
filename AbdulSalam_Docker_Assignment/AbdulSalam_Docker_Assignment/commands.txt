@@ -1,0 +1,23 @@
+# Useful commands for running and testing the assignment
+
+# Build and run with Docker Compose (local)
+docker compose up --build -d
+
+# Run DB migration (create tables)
+docker compose run addressbook npm run migrate
+
+# Create a sample person
+curl -X PUT -d "firstName=Bobbie&lastName=Draper" localhost:3000/persons
+
+# Get all persons
+curl localhost:3000/persons/all
+
+# Run tests inside the compose environment
+docker compose run addressbook npm test
+
+# Stop and remove containers
+docker compose down
+
+# Semaphore CI notes:
+# - Add a secret named DOCKER_USERNAME and DOCKER_PASSWORD in Semaphore project settings.
+# - The pipeline will build, test, and push the image to Docker Hub.
